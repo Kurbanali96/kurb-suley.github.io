@@ -1,0 +1,59 @@
+main {
+    width: 600px;
+    height: 450px;
+    background-color: white;
+    border: 1px solid black;
+    margin: 0 auto;
+   
+    
+    
+}
+h1 {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+p {
+    text-align: center;
+}
+
+input {
+    width: 215px;
+    height: 30px;
+    border-radius: 5px;
+
+}
+
+
+.knopka1 {
+    width: 450px;
+    height: 30px;
+    border-radius: 5px;
+}
+div {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+
+}
+button {
+    width: 450px;
+    height: 35px;
+    background-color: rgb(149, 86, 207);
+    color: white;
+    border-color: blueviolet;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.opis {
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
